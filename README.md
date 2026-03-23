@@ -36,6 +36,3 @@ This project is beginner-friendly and demonstrates:
 * Exception handling
 * User input handling
 
-
-Your Name
-
